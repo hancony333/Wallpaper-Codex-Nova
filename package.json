@@ -1,0 +1,14 @@
+{
+  "name": "codex-perlica-nova",
+  "version": "1.2.2",
+  "private": true,
+  "type": "module",
+  "description": "Single Codex launcher with optional intro video and welcome voice",
+  "scripts": {
+    "check": "node --check src/bridge.mjs && node --check src/cdp-client.mjs && node --check src/protocol.mjs && node --check src/page-selector.mjs && node --check src/launch-session.mjs && node --check client/injected.js",
+    "test": "node --test tools/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
