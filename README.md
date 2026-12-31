@@ -42,4 +42,4 @@ npm test
 ```
 ## thành quả sau khi làm đc ##
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/55f89545-cd1c-42de-a613-e326833704ad" />
-mọi người phải bấm vào nút Hiện màn hình chờ khi mở Codex và Phát lời chào sau khi màn hình chờ xuất hiện để mỗi nần ở app sẽ có hình lề dộng và giọng nói mà mọi người chọn suất hiện
+mọi người phải bấm vào nút Hiện màn hình chờ khi mở Codex và Phát lời chào sau khi màn hình chờ xuất hiện trong phàn cài đặt để mỗi lần ở app sẽ có hình lền dộng và giọng nói mà mọi người chọn suất hiện
